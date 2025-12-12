@@ -1,0 +1,3 @@
+[submodule "sfml-gui"]
+	path = sfml-gui
+	url = https://github.com/Demolicity/sfml-gui.git

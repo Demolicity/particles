@@ -1,0 +1,16 @@
+# CMake build dirs (CLion)
+cmake-build-*/
+build/
+
+# Common binaries
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# JetBrains
+.idea/
